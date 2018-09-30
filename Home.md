@@ -1,1 +1,8 @@
-Welcome to the 1dv607-workshop2-kr222if wiki!
+```JavaScript
+function Introduction() {
+let name = Mosa
+let lastName = Rasol Kasem
+const schoolProject = _1dv607-ws-2-jollypirates
+}
+```
+
